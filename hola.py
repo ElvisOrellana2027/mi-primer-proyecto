@@ -1,9 +1,9 @@
-print("Hola estoy aprendiendo programacion, no entinedo nada paro aqui empezamos con meta ambiciosas")
-print("Tengo hambre y sueño y estoy sin trabajo ahora, se acabaron mis ahorros, pero de algo se empieza")
-name = "Elvis"
-hours_studying = 2
+# 1. Ask the user for two numbers (Pedir dos números al usuario)
+num1 = float(input("Enter the first number: "))
+num2 = float(input("Enter the second number: "))
 
-if hours_studying >= 1:
-    print("Great job, " + name + "! Keep practicing.")
-else:
-    print("Try to study a little today.")
+# 2. Add them together (Sumarlos)
+result = num1 + num2
+
+# 3. Show the answer (Mostrar la respuesta)
+print("The result is:", result)
